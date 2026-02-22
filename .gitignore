@@ -27,3 +27,6 @@ ENV/
 
 # Chroma DB files
 chroma_db/
+
+# Large model files
+Modelfile
